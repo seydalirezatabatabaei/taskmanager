@@ -59,7 +59,7 @@ export default function RootLayout({
       dir="rtl"
       className={cn(vazirmatn.variable, ario1.variable, ario2.variable, ario3.variable, ario4.variable, "font-sans", geist.variable)}
     >
-      <body>
+      <body className="px-2">
         
         <Navbar />
 
