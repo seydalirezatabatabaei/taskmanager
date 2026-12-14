@@ -1,4 +1,4 @@
-
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
@@ -61,7 +61,9 @@ export default function RootLayout({
     >
       <body className="px-2">
         
-        <Navbar />
+      <Suspense fallback={<div className="h-16 border-b-2 border-gray-200" />}>
+          <Navbar />
+        </Suspense>
 
         {children}
         
